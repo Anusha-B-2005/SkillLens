@@ -1,0 +1,152 @@
+{
+    "Data Analyst": {
+        "beginner": [
+            "Excel basics: formulas, pivot tables",
+            "SQL: SELECT, WHERE, JOIN",
+            "Python basics"
+        ],
+        "intermediate": [
+            "Pandas: cleaning & grouping",
+            "Data visualization: Matplotlib & Seaborn",
+            "Power BI basics"
+        ],
+        "advanced": [
+            "Statistics: hypothesis testing",
+            "Performance tuning for dashboards",
+            "Domain projects"
+        ],
+        "resources": [
+            "Kaggle: Python, Pandas micro-courses",
+            "Microsoft Learn: Power BI"
+        ]
+    },
+    "Data Scientist": {
+        "beginner": [
+            "Python & statistics fundamentals",
+            "Pandas & NumPy basics"
+        ],
+        "intermediate": [
+            "Supervised learning, model evaluation",
+            "Feature engineering",
+            "Scikit-learn projects"
+        ],
+        "advanced": [
+            "Deep learning basics",
+            "Model deployment",
+            "Specializations (NLP, Time series)"
+        ],
+        "resources": [
+            "Coursera ML by Andrew Ng",
+            "fast.ai",
+            "Kaggle competitions"
+        ]
+    },
+    "Machine Learning Engineer": {
+        "beginner": [
+            "Python & linear algebra basics",
+            "Pipelines with scikit-learn"
+        ],
+        "intermediate": [
+            "Deep learning frameworks (TensorFlow/PyTorch)",
+            "Model evaluation & tuning"
+        ],
+        "advanced": [
+            "Model deployment, monitoring, scalability",
+            "Serving models at scale"
+        ],
+        "resources": [
+            "TensorFlow docs",
+            "AWS/GCP model deployment guides"
+        ]
+    },
+    "Full Stack Developer": {
+        "beginner": [
+            "HTML, CSS, JavaScript fundamentals",
+            "Git & version control"
+        ],
+        "intermediate": [
+            "Backend with Flask/Django or Node",
+            "Frontend with React",
+            "Databases (SQL)"
+        ],
+        "advanced": [
+            "Authentication, deployment, performance",
+            "Microservices basics"
+        ],
+        "resources": [
+            "freeCodeCamp",
+            "MDN Web Docs"
+        ]
+    },
+    "Cloud Engineer": {
+        "beginner": [
+            "Linux basics, Networking fundamentals",
+            "Intro to Cloud (AWS/GCP)"
+        ],
+        "intermediate": [
+            "AWS core services (EC2,S3,IAM)",
+            "IaC: Terraform basics",
+            "Docker containers"
+        ],
+        "advanced": [
+            "Kubernetes, HA architectures, cost optimization"
+        ],
+        "resources": [
+            "AWS docs",
+            "Terraform docs"
+        ]
+    },
+    "DevOps Engineer": {
+        "beginner": [
+            "Linux & shell scripting basics",
+            "Git & source control"
+        ],
+        "intermediate": [
+            "Docker & container workflows",
+            "CI/CD with Jenkins/GitHub Actions"
+        ],
+        "advanced": [
+            "Kubernetes ops, IaC with Terraform",
+            "Monitoring & observability"
+        ],
+        "resources": [
+            "Docker docs",
+            "Kubernetes tutorials"
+        ]
+    },
+    "Business Intelligence Analyst": {
+        "beginner": [
+            "Excel pivots & basic SQL",
+            "Intro to Power BI/Tableau"
+        ],
+        "intermediate": [
+            "DAX basics, dashboard design",
+            "ETL concepts"
+        ],
+        "advanced": [
+            "Data modeling, performance tuning",
+            "Business reporting standards"
+        ],
+        "resources": [
+            "Microsoft Learn: Power BI",
+            "Tableau tutorials"
+        ]
+    },
+    "Frontend Developer": {
+        "beginner": [
+            "HTML, CSS, JavaScript fundamentals"
+        ],
+        "intermediate": [
+            "React or Vue basics",
+            "State management & routing"
+        ],
+        "advanced": [
+            "Performance optimization, accessibility",
+            "Advanced frontend patterns"
+        ],
+        "resources": [
+            "MDN Web Docs",
+            "React docs"
+        ]
+    }
+}

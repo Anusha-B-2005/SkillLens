@@ -1,0 +1,74 @@
+role,skill,weight
+Data Analyst,excel,0.9
+Data Analyst,sql,1.0
+Data Analyst,pandas,0.9
+Data Analyst,power bi,0.8
+Data Analyst,statistics,0.85
+Data Analyst,tableau,0.75
+Data Analyst,visualization,0.7
+Data Scientist,python,1.0
+Data Scientist,pandas,0.95
+Data Scientist,numpy,0.9
+Data Scientist,machine learning,1.0
+Data Scientist,scikit-learn,0.9
+Data Scientist,deep learning,0.7
+Data Scientist,matplotlib,0.7
+Machine Learning Engineer,python,1.0
+Machine Learning Engineer,tensorflow,0.9
+Machine Learning Engineer,pytorch,0.9
+Machine Learning Engineer,model deployment,0.9
+Machine Learning Engineer,scikit-learn,0.9
+Full Stack Developer,html,1.0
+Full Stack Developer,css,0.9
+Full Stack Developer,javascript,1.0
+Full Stack Developer,react,0.9
+Full Stack Developer,nodejs,0.85
+Full Stack Developer,flask,0.8
+Full Stack Developer,django,0.85
+Backend Developer,python,0.9
+Backend Developer,java,0.9
+Backend Developer,nodejs,0.85
+Backend Developer,rest api,0.9
+Backend Developer,sql,0.85
+Business Intelligence Analyst,power bi,1.0
+Business Intelligence Analyst,tableau,0.95
+Business Intelligence Analyst,sql,0.9
+Business Intelligence Analyst,dax,0.9
+Business Intelligence Analyst,excel,0.9
+Cloud Engineer,linux,1.0
+Cloud Engineer,networking,0.95
+Cloud Engineer,aws,1.0
+Cloud Engineer,gcp,0.9
+Cloud Engineer,terraform,0.95
+Cloud Engineer,docker,0.85
+DevOps Engineer,docker,1.0
+DevOps Engineer,kubernetes,1.0
+DevOps Engineer,ci/cd,0.95
+DevOps Engineer,jenkins,0.85
+DevOps Engineer,github actions,0.85
+DevOps Engineer,terraform,0.9
+Frontend Developer,html,1.0
+Frontend Developer,css,0.95
+Frontend Developer,javascript,1.0
+Frontend Developer,react,0.95
+Frontend Developer,vue,0.85
+Security Engineer,network security,1.0
+Security Engineer,penetration testing,0.9
+Security Engineer,owasp,0.85
+Security Engineer,linux,0.8
+Data Engineer,sql,1.0
+Data Engineer,etl,0.95
+Data Engineer,airflow,0.9
+Data Engineer,spark,0.9
+Data Engineer,python,0.85
+QA Engineer,testing,1.0
+QA Engineer,automation,0.9
+QA Engineer,selenium,0.85
+QA Engineer,pytest,0.8
+UI/UX Designer,figma,1.0
+UI/UX Designer,design thinking,0.9
+UI/UX Designer,prototyping,0.85
+Mobile Developer,android,1.0
+Mobile Developer,kotlin,0.9
+Mobile Developer,ios,1.0
+Mobile Developer,swift,0.9
